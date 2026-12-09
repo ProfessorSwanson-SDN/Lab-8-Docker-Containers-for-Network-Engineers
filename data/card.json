@@ -1,0 +1,17 @@
+{
+    "success": true,
+    "deck_id": "oj6hhkf8zt6q",
+    "cards": [
+        {
+            "code": "6H",
+            "image": "https://deckofcardsapi.com/static/img/6H.png",
+            "images": {
+                "svg": "https://deckofcardsapi.com/static/img/6H.svg",
+                "png": "https://deckofcardsapi.com/static/img/6H.png"
+            },
+            "value": "6",
+            "suit": "HEARTS"
+        }
+    ],
+    "remaining": 51
+}

@@ -1,0 +1,35 @@
+---
+- name: Backup Cisco IOS XE configurations
+  hosts: iosxe
+  gather_facts: false
+
+  vars:
+    backup_dir: "{{ playbook_dir }}/../data/backups"
+
+  tasks:
+    - name: Create backup directory
+      ansible.builtin.file:
+        path: "{{ backup_dir }}"
+        state: directory
+        mode: "0700"
+      delegate_to: localhost
+      run_once: true
+
+    - name: Retrieve running configuration
+      cisco.ios.ios_command:
+        commands:
+          - show running-config
+      register: running_config
+      no_log: true
+
+    - name: Save running configuration
+      ansible.builtin.copy:
+        content: "{{ running_config.stdout[0] }}\n"
+        dest: "{{ backup_dir }}/{{ inventory_hostname }}.cfg"
+        mode: "0600"
+      delegate_to: localhost
+      no_log: true
+
+    - name: Display backup confirmation
+      ansible.builtin.debug:
+        msg: "Backup saved for {{ inventory_hostname }}"

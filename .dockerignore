@@ -1,0 +1,13 @@
+.git
+.github
+.devcontainer
+__pycache__
+**/__pycache__
+*.pyc
+.env
+.env.*
+.venv
+venv
+data/backups/
+*.pem
+*.key
