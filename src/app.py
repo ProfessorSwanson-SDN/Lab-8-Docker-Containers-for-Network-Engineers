@@ -47,7 +47,7 @@ def log(marker, **fields):
 
 # Validate webhook token
 def validate_token(
-    x_webhook_token: str | None = Header(default=None)
+    x_webhook_token: str | None = Header(default=None, alias="X-Webhook-Token")
 ):
     if (
         not WEBHOOK_TOKEN
