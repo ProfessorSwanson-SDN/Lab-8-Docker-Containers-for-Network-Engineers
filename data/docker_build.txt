@@ -1,0 +1,74 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+At line:1 char:1
++ docker build --progress=plain -t sdn-fastapi-backup:lab8 . 2>&1 | Tee ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.26kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 DONE 0.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 148B done
+#4 DONE 0.0s
+
+#5 [ 1/11] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#5 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 15.99kB done
+#6 DONE 0.0s
+
+#7 [ 5/11] COPY requirements.yml /app/requirements.yml
+#7 CACHED
+
+#8 [ 2/11] WORKDIR /app
+#8 CACHED
+
+#9 [ 3/11] RUN apt-get update && apt-get install -y --no-install-recommends     openssh-client     sshpass     git     curl     && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [ 4/11] RUN pip install --no-cache-dir     fastapi     uvicorn     requests     netmiko     ncclient     xmltodict     ansible     ansible-pylibssh
+#10 CACHED
+
+#11 [ 6/11] RUN ansible-galaxy collection install     -r /app/requirements.yml     -p /opt/ansible/collections
+#11 CACHED
+
+#12 [ 7/11] COPY src/ /app/src/
+#12 DONE 0.1s
+
+#13 [ 8/11] COPY playbooks/ /app/playbooks/
+#13 DONE 0.1s
+
+#14 [ 9/11] COPY inventories/ /app/inventories/
+#14 DONE 0.1s
+
+#15 [10/11] COPY logs/ /app/logs/
+#15 DONE 0.1s
+
+#16 [11/11] RUN groupadd --system appuser     && useradd --system --create-home     --gid appuser appuser     && mkdir -p /app/data/backups /app/logs     && chown -R appuser:appuser /app
+#16 DONE 0.4s
+
+#17 exporting to image
+#17 exporting layers
+#17 exporting layers 0.5s done
+#17 exporting manifest sha256:12ce04c2bf0173d22fe2e0e02088cf0357345a0fe2eeee75545b4c7dcd630a69 0.0s done
+#17 exporting config sha256:75c558e5dd74ea1c76b65203cffc07616301e9a7d23faf1151833f7db852bda7 0.0s done
+#17 exporting attestation manifest sha256:f5706f7530de501866b422623100ce1a77f70a84a1770d3c0a43b4cdd99f6ff2 0.0s done
+#17 exporting manifest list sha256:58455a7d34ffc92194437ef0665d9b3920865c04450f280a10ea36c02a5acb27
+#17 exporting manifest list sha256:58455a7d34ffc92194437ef0665d9b3920865c04450f280a10ea36c02a5acb27 0.0s done
+#17 naming to docker.io/library/sdn-fastapi-backup:lab8 done
+#17 unpacking to docker.io/library/sdn-fastapi-backup:lab8 0.1s done
+#17 DONE 0.8s
