@@ -1,0 +1,16 @@
+.git
+.github
+.devcontainer
+.venv
+__pycache__
+**/__pycache__
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.ssh
+.certs
+data/
+logs/
+.DS_Store

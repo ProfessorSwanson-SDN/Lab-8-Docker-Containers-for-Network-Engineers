@@ -1,0 +1,30 @@
+---
+- name: Back up Cisco IOS XE running configurations
+  hosts: iosxe
+  gather_facts: false
+
+  tasks:
+    - name: Retrieve running configuration
+      cisco.ios.ios_command:
+        commands:
+          - show running-config
+      register: running_config
+      no_log: true
+
+    - name: Validate configuration output
+      ansible.builtin.assert:
+        that:
+          - running_config.stdout | length > 0
+          - running_config.stdout[0] | trim | length > 0
+          - running_config.stdout[0] is search('(?m)^hostname ')
+          - running_config.stdout[0] is search('(?m)^end\s*$')
+        fail_msg: "Incomplete running configuration"
+      no_log: true
+
+    - name: Save configuration locally
+      ansible.builtin.copy:
+        content: "{{ running_config.stdout[0] }}\n"
+        dest: "/app/data/backups/{{ inventory_hostname }}_running_config.txt"
+        mode: "0600"
+      delegate_to: localhost
+      no_log: true

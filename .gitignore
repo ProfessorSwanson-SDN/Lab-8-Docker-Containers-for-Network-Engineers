@@ -207,3 +207,12 @@ marimo/_lsp/
 __marimo__/
 
 .DS_Store
+# Lab 8 credential protection
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ssh/
+.certs/
+known_hosts
