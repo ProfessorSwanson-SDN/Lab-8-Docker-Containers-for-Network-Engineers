@@ -1,0 +1,20 @@
+---
+all:
+  children:
+    iosxe:
+      hosts:
+        cat8k:
+          ansible_host: "{{ lookup('env', 'CAT8K_HOST') }}"
+        cat9k:
+          ansible_host: "{{ lookup('env', 'CAT9K_HOST') }}"
+      vars:
+        ansible_connection: ansible.netcommon.network_cli
+        ansible_network_os: cisco.ios.ios
+        ansible_user: "{{ lookup('env', 'ANSIBLE_USER') }}"
+        ansible_password: "{{ lookup('env', 'ANSIBLE_PASSWORD') }}"
+        ansible_port: 22
+        ansible_command_timeout: 60
+        ansible_connect_timeout: 30
+        ansible_network_cli_ssh_type: libssh
+        ansible_host_key_checking: true
+        ansible_host_key_auto_add: false

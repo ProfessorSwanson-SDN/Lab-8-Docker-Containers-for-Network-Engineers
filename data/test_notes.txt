@@ -1,0 +1,9 @@
+=== HEALTH ENDPOINT ===
+{"status":"healthy","application":"Lab 8 Docker Network Automation"}
+=== AUTHENTICATED WEBHOOK ===
+{"status":"success","message":"Authenticated webhook received"}
+=== UNAUTHORIZED REQUEST ===
+HTTP 401
+=== EXTERNAL API TEST ===
+{"status":"success","joke":"Where do hamburgers go to dance? The meat-ball.","output_file":"data/joke.json"}
+[ENDPOINT_VALIDATION_OK]
