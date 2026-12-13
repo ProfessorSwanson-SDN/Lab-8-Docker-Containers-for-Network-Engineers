@@ -1,0 +1,507 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.07kB done
+#1 DONE 0.1s
+
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [ 1/12] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#5 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#5 ...
+
+#6 [internal] load build context
+#6 transferring context: 30.60kB 0.0s done
+#6 DONE 0.1s
+
+#5 [ 1/12] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#5 sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 248B / 248B 0.0s done
+#5 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 6.29MB / 14.47MB 0.2s
+#5 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 14.47MB / 14.47MB 0.3s
+#5 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 1.29MB / 1.29MB 0.1s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 5.24MB / 29.84MB 0.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 0.3s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.6s
+#5 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 14.47MB / 14.47MB 1.4s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 1.4s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.2s done
+#5 DONE 2.8s
+
+#5 [ 1/12] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#5 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4
+#5 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0.2s done
+#5 DONE 2.9s
+
+#5 [ 1/12] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#5 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808
+#5 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0.9s done
+#5 DONE 3.8s
+
+#5 [ 1/12] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#5 extracting sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 0.0s done
+#5 DONE 3.9s
+
+#7 [ 2/12] WORKDIR /app
+#7 DONE 3.1s
+
+#8 [ 3/12] RUN apt-get update &&     apt-get install -y --no-install-recommends     openssh-client sshpass git &&     rm -rf /var/lib/apt/lists/*
+#8 0.815 Hit:1 http://deb.debian.org/debian trixie InRelease
+#8 0.815 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#8 0.822 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#8 0.874 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#8 0.964 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#8 0.965 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [329 kB]
+#8 1.748 Fetched 10.1 MB in 1s (10.1 MB/s)
+#8 1.748 Reading package lists...
+#8 2.501 Reading package lists...
+#8 3.160 Building dependency tree...
+#8 3.285 Reading state information...
+#8 3.488 The following additional packages will be installed:
+#8 3.489   git-man libbrotli1 libcbor0.10 libcom-err2 libcurl3t64-gnutls libedit2
+#8 3.489   liberror-perl libexpat1 libfido2-1 libgdbm-compat4t64 libgnutls30t64
+#8 3.489   libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1 libkrb5-3
+#8 3.489   libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libngtcp2-16
+#8 3.489   libngtcp2-crypto-gnutls8 libp11-kit0 libperl5.40 libpsl5t64 librtmp1
+#8 3.489   libsasl2-2 libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5 perl
+#8 3.489   perl-modules-5.40
+#8 3.490 Suggested packages:
+#8 3.490   gettext-base git-doc git-email git-gui gitk gitweb git-cvs git-mediawiki
+#8 3.490   git-svn gnutls-bin krb5-doc krb5-user sensible-utils keychain libpam-ssh
+#8 3.490   monkeysphere ssh-askpass perl-doc libterm-readline-gnu-perl
+#8 3.490   | libterm-readline-perl-perl make libtap-harness-archive-perl
+#8 3.490 Recommended packages:
+#8 3.490   patch less krb5-locales libldap-common publicsuffix libsasl2-modules xauth
+#8 3.699 The following NEW packages will be installed:
+#8 3.699   git git-man libbrotli1 libcbor0.10 libcom-err2 libcurl3t64-gnutls libedit2
+#8 3.699   liberror-perl libexpat1 libfido2-1 libgdbm-compat4t64 libgnutls30t64
+#8 3.699   libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1 libkrb5-3
+#8 3.699   libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libngtcp2-16
+#8 3.699   libngtcp2-crypto-gnutls8 libp11-kit0 libperl5.40 libpsl5t64 librtmp1
+#8 3.699   libsasl2-2 libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5
+#8 3.700   openssh-client perl perl-modules-5.40 sshpass
+#8 3.736 0 upgraded, 36 newly installed, 0 to remove and 8 not upgraded.
+#8 3.736 Need to get 24.9 MB of archives.
+#8 3.736 After this operation, 125 MB of additional disk space will be used.
+#8 3.736 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+#8 3.753 Get:2 http://deb.debian.org/debian trixie/main amd64 libedit2 amd64 3.1-20250104-1 [93.8 kB]
+#8 3.754 Get:3 http://deb.debian.org/debian trixie/main amd64 libcbor0.10 amd64 0.10.2-2 [28.3 kB]
+#8 3.756 Get:4 http://deb.debian.org/debian trixie/main amd64 libfido2-1 amd64 1.15.0-1+b1 [78.7 kB]
+#8 3.759 Get:5 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+#8 3.761 Get:6 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+#8 3.762 Get:7 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+#8 3.766 Get:8 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+#8 3.767 Get:9 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+#8 3.771 Get:10 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+#8 3.774 Get:11 http://deb.debian.org/debian trixie/main amd64 openssh-client amd64 1:10.0p1-7+deb13u4 [990 kB]
+#8 3.779 Get:12 http://deb.debian.org/debian trixie/main amd64 perl-modules-5.40 all 5.40.1-6+deb13u1 [3014 kB]
+#8 3.801 Get:13 http://deb.debian.org/debian trixie/main amd64 libgdbm-compat4t64 amd64 1.24-2 [50.3 kB]
+#8 3.801 Get:14 http://deb.debian.org/debian trixie/main amd64 libperl5.40 amd64 5.40.1-6+deb13u1 [4326 kB]
+#8 3.826 Get:15 http://deb.debian.org/debian trixie/main amd64 perl amd64 5.40.1-6+deb13u1 [268 kB]
+#8 3.828 Get:16 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+#8 3.830 Get:17 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+#8 3.834 Get:18 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+#8 3.835 Get:19 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+#8 3.837 Get:20 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+#8 3.840 Get:21 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+#8 3.847 Get:22 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+#8 3.847 Get:23 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+#8 3.847 Get:24 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+#8 3.847 Get:25 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+#8 3.848 Get:26 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+#8 3.850 Get:27 http://deb.debian.org/debian trixie/main amd64 libngtcp2-16 amd64 1.11.0-1+deb13u1 [132 kB]
+#8 3.850 Get:28 http://deb.debian.org/debian trixie/main amd64 libngtcp2-crypto-gnutls8 amd64 1.11.0-1+deb13u1 [29.5 kB]
+#8 3.850 Get:29 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+#8 3.851 Get:30 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+#8 3.853 Get:31 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+#8 3.855 Get:32 http://deb.debian.org/debian trixie/main amd64 libcurl3t64-gnutls amd64 8.14.1-2+deb13u7 [385 kB]
+#8 3.858 Get:33 http://deb.debian.org/debian trixie/main amd64 liberror-perl all 0.17030-1 [26.9 kB]
+#8 3.858 Get:34 http://deb.debian.org/debian trixie/main amd64 git-man all 1:2.47.3-0+deb13u1 [2205 kB]
+#8 3.875 Get:35 http://deb.debian.org/debian trixie/main amd64 git amd64 1:2.47.3-0+deb13u1 [8862 kB]
+#8 3.922 Get:36 http://deb.debian.org/debian trixie/main amd64 sshpass amd64 1.10-0.1 [12.7 kB]
+#8 4.932 debconf: unable to initialize frontend: Dialog
+#8 4.932 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#8 4.932 debconf: falling back to frontend: Readline
+#8 4.932 debconf: unable to initialize frontend: Readline
+#8 4.932 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 36.)
+#8 4.932 debconf: falling back to frontend: Teletype
+#8 4.938 debconf: unable to initialize frontend: Teletype
+#8 4.938 debconf: (This frontend requires a controlling tty.)
+#8 4.938 debconf: falling back to frontend: Noninteractive
+#8 6.187 Fetched 24.9 MB in 0s (118 MB/s)
+#8 6.256 Selecting previously unselected package libexpat1:amd64.
+#8 6.256 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5657 files and directories currently installed.)
+#8 6.303 Preparing to unpack .../00-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+#8 6.309 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#8 6.376 Selecting previously unselected package libedit2:amd64.
+#8 6.377 Preparing to unpack .../01-libedit2_3.1-20250104-1_amd64.deb ...
+#8 6.380 Unpacking libedit2:amd64 (3.1-20250104-1) ...
+#8 6.427 Selecting previously unselected package libcbor0.10:amd64.
+#8 6.429 Preparing to unpack .../02-libcbor0.10_0.10.2-2_amd64.deb ...
+#8 6.432 Unpacking libcbor0.10:amd64 (0.10.2-2) ...
+#8 6.475 Selecting previously unselected package libfido2-1:amd64.
+#8 6.477 Preparing to unpack .../03-libfido2-1_1.15.0-1+b1_amd64.deb ...
+#8 6.482 Unpacking libfido2-1:amd64 (1.15.0-1+b1) ...
+#8 6.519 Selecting previously unselected package libkrb5support0:amd64.
+#8 6.521 Preparing to unpack .../04-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+#8 6.526 Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#8 6.562 Selecting previously unselected package libcom-err2:amd64.
+#8 6.562 Preparing to unpack .../05-libcom-err2_1.47.2-3+b12_amd64.deb ...
+#8 6.570 Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+#8 6.615 Selecting previously unselected package libk5crypto3:amd64.
+#8 6.616 Preparing to unpack .../06-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+#8 6.620 Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#8 6.661 Selecting previously unselected package libkeyutils1:amd64.
+#8 6.662 Preparing to unpack .../07-libkeyutils1_1.6.3-6_amd64.deb ...
+#8 6.668 Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+#8 6.706 Selecting previously unselected package libkrb5-3:amd64.
+#8 6.706 Preparing to unpack .../08-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+#8 6.709 Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#8 6.780 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#8 6.781 Preparing to unpack .../09-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+#8 6.784 Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#8 6.826 Selecting previously unselected package openssh-client.
+#8 6.827 Preparing to unpack .../10-openssh-client_1%3a10.0p1-7+deb13u4_amd64.deb ...
+#8 6.846 Unpacking openssh-client (1:10.0p1-7+deb13u4) ...
+#8 6.934 Selecting previously unselected package perl-modules-5.40.
+#8 6.936 Preparing to unpack .../11-perl-modules-5.40_5.40.1-6+deb13u1_all.deb ...
+#8 6.942 Unpacking perl-modules-5.40 (5.40.1-6+deb13u1) ...
+#8 7.369 Selecting previously unselected package libgdbm-compat4t64:amd64.
+#8 7.371 Preparing to unpack .../12-libgdbm-compat4t64_1.24-2_amd64.deb ...
+#8 7.374 Unpacking libgdbm-compat4t64:amd64 (1.24-2) ...
+#8 7.417 Selecting previously unselected package libperl5.40:amd64.
+#8 7.417 Preparing to unpack .../13-libperl5.40_5.40.1-6+deb13u1_amd64.deb ...
+#8 7.421 Unpacking libperl5.40:amd64 (5.40.1-6+deb13u1) ...
+#8 7.928 Selecting previously unselected package perl.
+#8 7.928 Preparing to unpack .../14-perl_5.40.1-6+deb13u1_amd64.deb ...
+#8 7.932 Unpacking perl (5.40.1-6+deb13u1) ...
+#8 7.988 Selecting previously unselected package libbrotli1:amd64.
+#8 7.990 Preparing to unpack .../15-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+#8 7.994 Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#8 8.075 Selecting previously unselected package libunistring5:amd64.
+#8 8.077 Preparing to unpack .../16-libunistring5_1.3-2_amd64.deb ...
+#8 8.081 Unpacking libunistring5:amd64 (1.3-2) ...
+#8 8.144 Selecting previously unselected package libidn2-0:amd64.
+#8 8.144 Preparing to unpack .../17-libidn2-0_2.3.8-2_amd64.deb ...
+#8 8.148 Unpacking libidn2-0:amd64 (2.3.8-2) ...
+#8 8.197 Selecting previously unselected package libp11-kit0:amd64.
+#8 8.197 Preparing to unpack .../18-libp11-kit0_0.25.5-3_amd64.deb ...
+#8 8.203 Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+#8 8.273 Selecting previously unselected package libtasn1-6:amd64.
+#8 8.275 Preparing to unpack .../19-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+#8 8.279 Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#8 8.316 Selecting previously unselected package libgnutls30t64:amd64.
+#8 8.318 Preparing to unpack .../20-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+#8 8.322 Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#8 8.403 Selecting previously unselected package libsasl2-modules-db:amd64.
+#8 8.403 Preparing to unpack .../21-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+#8 8.407 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#8 8.447 Selecting previously unselected package libsasl2-2:amd64.
+#8 8.448 Preparing to unpack .../22-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+#8 8.453 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#8 8.495 Selecting previously unselected package libldap2:amd64.
+#8 8.495 Preparing to unpack .../23-libldap2_2.6.10+dfsg-1_amd64.deb ...
+#8 8.498 Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+#8 8.547 Selecting previously unselected package libnghttp2-14:amd64.
+#8 8.547 Preparing to unpack .../24-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+#8 8.556 Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#8 8.595 Selecting previously unselected package libnghttp3-9:amd64.
+#8 8.596 Preparing to unpack .../25-libnghttp3-9_1.8.0-1_amd64.deb ...
+#8 8.603 Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+#8 8.641 Selecting previously unselected package libngtcp2-16:amd64.
+#8 8.642 Preparing to unpack .../26-libngtcp2-16_1.11.0-1+deb13u1_amd64.deb ...
+#8 8.648 Unpacking libngtcp2-16:amd64 (1.11.0-1+deb13u1) ...
+#8 8.713 Selecting previously unselected package libngtcp2-crypto-gnutls8:amd64.
+#8 8.713 Preparing to unpack .../27-libngtcp2-crypto-gnutls8_1.11.0-1+deb13u1_amd64.deb ...
+#8 8.719 Unpacking libngtcp2-crypto-gnutls8:amd64 (1.11.0-1+deb13u1) ...
+#8 8.755 Selecting previously unselected package libpsl5t64:amd64.
+#8 8.755 Preparing to unpack .../28-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+#8 8.759 Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#8 8.800 Selecting previously unselected package librtmp1:amd64.
+#8 8.801 Preparing to unpack .../29-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+#8 8.807 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#8 8.847 Selecting previously unselected package libssh2-1t64:amd64.
+#8 8.847 Preparing to unpack .../30-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+#8 8.850 Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#8 8.892 Selecting previously unselected package libcurl3t64-gnutls:amd64.
+#8 8.893 Preparing to unpack .../31-libcurl3t64-gnutls_8.14.1-2+deb13u7_amd64.deb ...
+#8 8.898 Unpacking libcurl3t64-gnutls:amd64 (8.14.1-2+deb13u7) ...
+#8 8.951 Selecting previously unselected package liberror-perl.
+#8 8.953 Preparing to unpack .../32-liberror-perl_0.17030-1_all.deb ...
+#8 8.958 Unpacking liberror-perl (0.17030-1) ...
+#8 8.989 Selecting previously unselected package git-man.
+#8 8.990 Preparing to unpack .../33-git-man_1%3a2.47.3-0+deb13u1_all.deb ...
+#8 8.995 Unpacking git-man (1:2.47.3-0+deb13u1) ...
+#8 9.083 Selecting previously unselected package git.
+#8 9.085 Preparing to unpack .../34-git_1%3a2.47.3-0+deb13u1_amd64.deb ...
+#8 9.095 Unpacking git (1:2.47.3-0+deb13u1) ...
+#8 9.548 Selecting previously unselected package sshpass.
+#8 9.548 Preparing to unpack .../35-sshpass_1.10-0.1_amd64.deb ...
+#8 9.551 Unpacking sshpass (1.10-0.1) ...
+#8 9.599 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#8 9.612 Setting up libkeyutils1:amd64 (1.6.3-6) ...
+#8 9.621 Setting up libgdbm-compat4t64:amd64 (1.24-2) ...
+#8 9.631 Setting up libcbor0.10:amd64 (0.10.2-2) ...
+#8 9.644 Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#8 9.656 Setting up libedit2:amd64 (3.1-20250104-1) ...
+#8 9.685 Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#8 9.695 Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+#8 9.704 Setting up sshpass (1.10-0.1) ...
+#8 9.718 Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#8 9.727 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#8 9.734 Setting up libp11-kit0:amd64 (0.25.5-3) ...
+#8 9.742 Setting up libunistring5:amd64 (1.3-2) ...
+#8 9.748 Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#8 9.753 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#8 9.767 Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+#8 9.778 Setting up perl-modules-5.40 (5.40.1-6+deb13u1) ...
+#8 9.791 Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#8 9.800 Setting up git-man (1:2.47.3-0+deb13u1) ...
+#8 9.807 Setting up libngtcp2-16:amd64 (1.11.0-1+deb13u1) ...
+#8 9.826 Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#8 9.835 Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#8 9.850 Setting up libfido2-1:amd64 (1.15.0-1+b1) ...
+#8 9.856 Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+#8 9.865 Setting up libidn2-0:amd64 (2.3.8-2) ...
+#8 9.876 Setting up libperl5.40:amd64 (5.40.1-6+deb13u1) ...
+#8 9.887 Setting up perl (5.40.1-6+deb13u1) ...
+#8 9.908 Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#8 9.920 Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#8 9.927 Setting up openssh-client (1:10.0p1-7+deb13u4) ...
+#8 10.21 Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#8 10.22 Setting up liberror-perl (0.17030-1) ...
+#8 10.23 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#8 10.24 Setting up libngtcp2-crypto-gnutls8:amd64 (1.11.0-1+deb13u1) ...
+#8 10.26 Setting up libcurl3t64-gnutls:amd64 (8.14.1-2+deb13u7) ...
+#8 10.27 Setting up git (1:2.47.3-0+deb13u1) ...
+#8 10.28 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#8 DONE 13.1s
+
+#9 [ 4/12] COPY requirements.txt .
+#9 DONE 0.2s
+
+#10 [ 5/12] RUN pip install --no-cache-dir -r requirements.txt
+#10 2.550 Collecting fastapi (from -r requirements.txt (line 1))
+#10 2.585   Downloading fastapi-0.168.0-py3-none-any.whl.metadata (27 kB)
+#10 2.634 Collecting uvicorn (from -r requirements.txt (line 2))
+#10 2.641   Downloading uvicorn-0.56.0-py3-none-any.whl.metadata (6.8 kB)
+#10 2.689 Collecting requests (from -r requirements.txt (line 3))
+#10 2.697   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#10 2.720 Collecting netmiko (from -r requirements.txt (line 4))
+#10 2.727   Downloading netmiko-4.8.0-py3-none-any.whl.metadata (8.4 kB)
+#10 2.765 Collecting ncclient (from -r requirements.txt (line 5))
+#10 2.774   Downloading ncclient-0.7.2-py3-none-any.whl.metadata (12 kB)
+#10 2.797 Collecting xmltodict (from -r requirements.txt (line 6))
+#10 2.805   Downloading xmltodict-1.1.1-py3-none-any.whl.metadata (16 kB)
+#10 2.907 Collecting ansible (from -r requirements.txt (line 7))
+#10 2.919   Downloading ansible-12.3.0-py3-none-any.whl.metadata (8.1 kB)
+#10 3.134 Collecting ansible-pylibssh (from -r requirements.txt (line 8))
+#10 3.141   Downloading ansible_pylibssh-1.4.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (68 kB)
+#10 3.149      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68.2/68.2 kB 23.6 MB/s eta 0:00:00
+#10 3.270 Collecting starlette>=1.6.0 (from fastapi->-r requirements.txt (line 1))
+#10 3.280   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 3.313 Collecting anyio>=4.1.0 (from fastapi->-r requirements.txt (line 1))
+#10 3.320   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 3.548 Collecting pydantic>=2.9.0 (from fastapi->-r requirements.txt (line 1))
+#10 3.559   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#10 3.563      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 80.7 MB/s eta 0:00:00
+#10 3.603 Collecting typing-extensions>=4.13.0 (from fastapi->-r requirements.txt (line 1))
+#10 3.611   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 3.629 Collecting typing-inspection>=0.4.2 (from fastapi->-r requirements.txt (line 1))
+#10 3.637   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 3.659 Collecting annotated-doc>=0.0.2 (from fastapi->-r requirements.txt (line 1))
+#10 3.674   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#10 3.711 Collecting opentelemetry-api>=1.44.0 (from fastapi->-r requirements.txt (line 1))
+#10 3.735   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#10 3.777 Collecting click>=7.0 (from uvicorn->-r requirements.txt (line 2))
+#10 3.789   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 3.807 Collecting h11>=0.8 (from uvicorn->-r requirements.txt (line 2))
+#10 3.823   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 4.037 Collecting charset_normalizer<4,>=2 (from requests->-r requirements.txt (line 3))
+#10 4.045   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#10 4.048      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 146.4 MB/s eta 0:00:00
+#10 4.082 Collecting idna<4,>=2.5 (from requests->-r requirements.txt (line 3))
+#10 4.091   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#10 4.152 Collecting urllib3<3,>=1.26 (from requests->-r requirements.txt (line 3))
+#10 4.164   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#10 4.194 Collecting certifi>=2023.5.7 (from requests->-r requirements.txt (line 3))
+#10 4.201   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#10 4.275 Collecting ntc-templates>=3.1.0 (from netmiko->-r requirements.txt (line 4))
+#10 4.286   Downloading ntc_templates-9.4.1-py3-none-any.whl.metadata (4.2 kB)
+#10 4.325 Collecting paramiko>=3.5.1 (from netmiko->-r requirements.txt (line 4))
+#10 4.332   Downloading paramiko-5.1.0-py3-none-any.whl.metadata (3.8 kB)
+#10 4.351 Collecting pyserial>=3.3 (from netmiko->-r requirements.txt (line 4))
+#10 4.359   Downloading pyserial-3.5-py2.py3-none-any.whl.metadata (1.6 kB)
+#10 4.417 Collecting pyyaml>=6.0.2 (from netmiko->-r requirements.txt (line 4))
+#10 4.432   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#10 4.539 Collecting rich>=13.8 (from netmiko->-r requirements.txt (line 4))
+#10 4.547   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#10 4.590 Collecting scp>=0.13.6 (from netmiko->-r requirements.txt (line 4))
+#10 4.602   Downloading scp-0.16.2-py2.py3-none-any.whl.metadata (4.6 kB)
+#10 4.623 Collecting textfsm>=1.1.3 (from netmiko->-r requirements.txt (line 4))
+#10 4.631   Downloading textfsm-2.1.2-py2.py3-none-any.whl.metadata (2.7 kB)
+#10 4.989 Collecting lxml>=3.3.0 (from ncclient->-r requirements.txt (line 5))
+#10 4.996   Downloading lxml-6.2.1-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+#10 5.155 Collecting ansible-core~=2.19.5 (from ansible->-r requirements.txt (line 7))
+#10 5.165   Downloading ansible_core-2.19.15-py3-none-any.whl.metadata (7.7 kB)
+#10 5.216 Collecting jinja2>=3.1.0 (from ansible-core~=2.19.5->ansible->-r requirements.txt (line 7))
+#10 5.224   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 5.734 Collecting cryptography (from ansible-core~=2.19.5->ansible->-r requirements.txt (line 7))
+#10 5.743   Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+#10 5.746 Requirement already satisfied: packaging in /usr/local/lib/python3.11/site-packages (from ansible-core~=2.19.5->ansible->-r requirements.txt (line 7)) (26.4)
+#10 5.768 Collecting resolvelib<2.0.0,>=0.5.3 (from ansible-core~=2.19.5->ansible->-r requirements.txt (line 7))
+#10 5.776   Downloading resolvelib-1.2.1-py3-none-any.whl.metadata (3.7 kB)
+#10 5.902 Collecting bcrypt>=3.2 (from paramiko>=3.5.1->netmiko->-r requirements.txt (line 4))
+#10 5.911   Downloading bcrypt-5.1.0-cp39-abi3-manylinux_2_34_x86_64.whl.metadata (6.2 kB)
+#10 5.970 Collecting invoke>=2.0 (from paramiko>=3.5.1->netmiko->-r requirements.txt (line 4))
+#10 5.977   Downloading invoke-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+#10 6.012 Collecting pynacl>=1.5 (from paramiko>=3.5.1->netmiko->-r requirements.txt (line 4))
+#10 6.019   Downloading pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl.metadata (10.0 kB)
+#10 6.055 Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi->-r requirements.txt (line 1))
+#10 6.074   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 7.206 Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi->-r requirements.txt (line 1))
+#10 7.217   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#10 7.264 Collecting markdown-it-py>=2.2.0 (from rich>=13.8->netmiko->-r requirements.txt (line 4))
+#10 7.272   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+#10 7.307 Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.8->netmiko->-r requirements.txt (line 4))
+#10 7.314   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#10 7.579 Collecting cffi>=2.0.0 (from cryptography->ansible-core~=2.19.5->ansible->-r requirements.txt (line 7))
+#10 7.588   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#10 7.692 Collecting MarkupSafe>=2.0 (from jinja2>=3.1.0->ansible-core~=2.19.5->ansible->-r requirements.txt (line 7))
+#10 7.701   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 7.832 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8->netmiko->-r requirements.txt (line 4))
+#10 7.842   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#10 7.906 Collecting pycparser (from cffi>=2.0.0->cryptography->ansible-core~=2.19.5->ansible->-r requirements.txt (line 7))
+#10 7.914   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#10 7.950 Downloading fastapi-0.168.0-py3-none-any.whl (162 kB)
+#10 7.953    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 162.0/162.0 kB 213.4 MB/s eta 0:00:00
+#10 7.964 Downloading uvicorn-0.56.0-py3-none-any.whl (88 kB)
+#10 7.966    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 88.6/88.6 kB 263.3 MB/s eta 0:00:00
+#10 7.974 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#10 7.976    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 270.5 MB/s eta 0:00:00
+#10 7.984 Downloading netmiko-4.8.0-py3-none-any.whl (294 kB)
+#10 7.988    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 294.7/294.7 kB 257.5 MB/s eta 0:00:00
+#10 8.000 Downloading ncclient-0.7.2-py3-none-any.whl (95 kB)
+#10 8.003    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 95.6/95.6 kB 156.3 MB/s eta 0:00:00
+#10 8.011 Downloading xmltodict-1.1.1-py3-none-any.whl (14 kB)
+#10 8.019 Downloading ansible-12.3.0-py3-none-any.whl (54.4 MB)
+#10 8.370    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.4/54.4 MB 179.5 MB/s eta 0:00:00
+#10 8.380 Downloading ansible_pylibssh-1.4.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (2.6 MB)
+#10 8.400    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 145.5 MB/s eta 0:00:00
+#10 8.408 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 8.420 Downloading ansible_core-2.19.15-py3-none-any.whl (2.4 MB)
+#10 8.433    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 206.3 MB/s eta 0:00:00
+#10 8.441 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 8.444    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 304.1 MB/s eta 0:00:00
+#10 8.452 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#10 8.454    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 163.0 MB/s eta 0:00:00
+#10 8.462 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#10 8.468    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 95.1 MB/s eta 0:00:00
+#10 8.476 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 8.478    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 258.3 MB/s eta 0:00:00
+#10 8.486 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 8.494 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#10 8.496    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.7/70.7 kB 289.6 MB/s eta 0:00:00
+#10 8.504 Downloading lxml-6.2.1-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+#10 8.525    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 268.5 MB/s eta 0:00:00
+#10 8.532 Downloading ntc_templates-9.4.1-py3-none-any.whl (654 kB)
+#10 8.537    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 654.2/654.2 kB 287.7 MB/s eta 0:00:00
+#10 8.545 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 8.547    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.4/65.4 kB 113.2 MB/s eta 0:00:00
+#10 8.554 Downloading paramiko-5.1.0-py3-none-any.whl (211 kB)
+#10 8.557    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 211.6/211.6 kB 239.8 MB/s eta 0:00:00
+#10 8.565 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 8.569    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 494.9/494.9 kB 211.5 MB/s eta 0:00:00
+#10 8.578 Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 8.592    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 200.4 MB/s eta 0:00:00
+#10 8.601 Downloading pyserial-3.5-py2.py3-none-any.whl (90 kB)
+#10 8.603    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.6/90.6 kB 206.7 MB/s eta 0:00:00
+#10 8.611 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#10 8.616    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 242.1 MB/s eta 0:00:00
+#10 8.627 Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+#10 8.630    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 310.7/310.7 kB 294.2 MB/s eta 0:00:00
+#10 8.639 Downloading scp-0.16.2-py2.py3-none-any.whl (9.0 kB)
+#10 8.649 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 8.655    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.6/80.6 kB 214.3 MB/s eta 0:00:00
+#10 8.665 Downloading textfsm-2.1.2-py2.py3-none-any.whl (44 kB)
+#10 8.667    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.6/44.6 kB 166.0 MB/s eta 0:00:00
+#10 8.676 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 8.679    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 239.3 MB/s eta 0:00:00
+#10 8.687 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 8.695 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#10 8.697    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 264.8 MB/s eta 0:00:00
+#10 8.707 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 8.714 Downloading bcrypt-5.1.0-cp39-abi3-manylinux_2_34_x86_64.whl (265 kB)
+#10 8.717    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 265.3/265.3 kB 308.2 MB/s eta 0:00:00
+#10 8.725 Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+#10 8.749    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 229.5 MB/s eta 0:00:00
+#10 8.758 Downloading invoke-3.0.3-py3-none-any.whl (160 kB)
+#10 8.762    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 161.0/161.0 kB 191.8 MB/s eta 0:00:00
+#10 8.770 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 8.772    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 242.6 MB/s eta 0:00:00
+#10 8.780 Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+#10 8.782    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 97.0/97.0 kB 264.5 MB/s eta 0:00:00
+#10 8.790 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#10 8.797    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 275.7 MB/s eta 0:00:00
+#10 8.806 Downloading pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl (1.4 MB)
+#10 8.814    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 245.2 MB/s eta 0:00:00
+#10 8.821 Downloading resolvelib-1.2.1-py3-none-any.whl (18 kB)
+#10 8.830 Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+#10 8.833    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 217.8/217.8 kB 143.0 MB/s eta 0:00:00
+#10 8.842 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 8.849 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#10 8.858 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#10 8.862    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 197.3 MB/s eta 0:00:00
+#10 9.403 Installing collected packages: textfsm, pyserial, xmltodict, urllib3, typing-extensions, resolvelib, pyyaml, pygments, pycparser, ntc-templates, mdurl, MarkupSafe, lxml, invoke, idna, h11, click, charset_normalizer, certifi, bcrypt, ansible-pylibssh, annotated-types, annotated-doc, uvicorn, typing-inspection, requests, pydantic-core, opentelemetry-api, markdown-it-py, jinja2, cffi, anyio, starlette, rich, pynacl, pydantic, cryptography, paramiko, fastapi, ansible-core, scp, ncclient, ansible, netmiko
+#10 52.35 Successfully installed MarkupSafe-3.0.4 annotated-doc-0.0.7 annotated-types-0.8.0 ansible-12.3.0 ansible-core-2.19.15 ansible-pylibssh-1.4.0 anyio-4.16.0 bcrypt-5.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cryptography-51.0.1 fastapi-0.168.0 h11-0.16.0 idna-3.22 invoke-3.0.3 jinja2-3.1.6 lxml-6.2.1 markdown-it-py-4.3.0 mdurl-0.1.2 ncclient-0.7.2 netmiko-4.8.0 ntc-templates-9.4.1 opentelemetry-api-1.46.1 paramiko-5.1.0 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pynacl-1.6.2 pyserial-3.5 pyyaml-6.0.4 requests-2.34.2 resolvelib-1.2.1 rich-15.0.0 scp-0.16.2 starlette-1.10.0 textfsm-2.1.2 typing-extensions-4.16.0 typing-inspection-0.4.5 urllib3-2.8.0 uvicorn-0.56.0 xmltodict-1.1.1
+#10 52.35 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#10 52.47 
+#10 52.47 [notice] A new release of pip is available: 24.0 -> 26.3.1
+#10 52.47 [notice] To update, run: pip install --upgrade pip
+#10 DONE 55.6s
+
+#11 [ 6/12] COPY requirements.yml .
+#11 DONE 1.1s
+
+#12 [ 7/12] RUN ansible-galaxy collection install     -r /app/requirements.yml     -p /usr/share/ansible/collections
+#12 2.520 /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+#12 2.520   from cryptography.hazmat.primitives.asymmetric.dsa import (
+#12 2.897 Starting galaxy collection install process
+#12 2.897 Nothing to do. All requested collections are already installed. If you want to reinstall them, consider using `--force`.
+#12 DONE 3.0s
+
+#13 [ 8/12] COPY src/ ./src/
+#13 DONE 0.1s
+
+#14 [ 9/12] COPY playbooks/ ./playbooks/
+#14 DONE 0.1s
+
+#15 [10/12] COPY inventories/ ./inventories/
+#15 DONE 0.0s
+
+#16 [11/12] COPY logs/ ./logs/
+#16 DONE 0.0s
+
+#17 [12/12] RUN useradd -m -u 1000 appuser &&     mkdir -p /app/data/backups /app/logs &&     chown -R appuser:appuser /app
+#17 DONE 0.6s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 29.6s done
+#18 exporting manifest sha256:58cf7e2fba4b2f2880aed4977cd3dc7d0da010860958e1418a3f2d432e52d34e
+#18 exporting manifest sha256:58cf7e2fba4b2f2880aed4977cd3dc7d0da010860958e1418a3f2d432e52d34e 0.0s done
+#18 exporting config sha256:b4dd342d29445c8cf7d41c8c4f366497c2910aee6feb95279afec178957448a8 0.0s done
+#18 exporting attestation manifest sha256:837848dead6be076bb4c74301a8829eba61e743fd9458477205809a3a48eabe1 0.0s done
+#18 exporting manifest list sha256:84dde79cad8f2344354f10be7d76d57d1ead96437999909299443c7e163d85b9 0.0s done
+#18 naming to docker.io/library/sdn-fastapi-backup:lab8 done
+#18 unpacking to docker.io/library/sdn-fastapi-backup:lab8
+#18 unpacking to docker.io/library/sdn-fastapi-backup:lab8 28.5s done
+#18 DONE 58.3s

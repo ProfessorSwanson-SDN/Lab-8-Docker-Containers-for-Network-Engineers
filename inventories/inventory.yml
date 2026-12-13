@@ -1,0 +1,16 @@
+
+---
+all:
+  children:
+    iosxe:
+      hosts:
+        cat8k:
+          ansible_host: "{{ lookup('env', 'CAT8K_HOST') }}"
+        cat9k:
+          ansible_host: "{{ lookup('env', 'CAT9K_HOST') }}"
+      vars:
+        ansible_network_os: cisco.ios.ios
+        ansible_connection: ansible.netcommon.network_cli
+        ansible_port: 22
+        ansible_user: "{{ lookup('env', 'ANSIBLE_USER') }}"
+        ansible_password: "{{ lookup('env', 'ANSIBLE_PASSWORD') }}"

@@ -1,0 +1,40 @@
+Lab 8 - Container Health and Webhook Testing
+
+Docker container: sdn-lab8
+Container status: Healthy
+Application user: appuser (UID 1000)
+
+GET /health: HTTP 200 OK
+POST /joke: HTTP 200 OK
+Webhook token validation: Successful
+External Dad Joke API: Successful
+
+Files generated:
+data/joke.json
+data/joke.txt
+
+All health and non-backup webhook tests passed.
+
+Ansible Backup Testing:
+Ansible installation: Successful
+Cisco IOS collection: Verified
+Ansible Netcommon collection: Verified
+Inventory validation: Successful
+Backup playbook syntax: Successful
+CAT8K SSH connectivity: Reachable
+CAT9K SSH connectivity: Reachable
+
+The Cisco DevNet sandbox portal reported an error
+and stopped working. Valid device credentials could
+not be obtained. Actual configuration backups remain
+pending due to the sandbox issue.
+
+Cisco Sandbox Status:
+CAT8K: Provisioning failed.
+CAT9K: Provisioning failed.
+Both devices responded on SSH port 22 from inside Docker.
+However, valid device credentials could not be obtained
+because both sandbox environments failed.
+
+Ansible backup implementation is complete.
+Actual configuration retrieval could not be verified.
